@@ -69,4 +69,4 @@ union = union_of_two_sorted_arrays_two_pointers(arr1, arr2, len(arr1), len(arr2)
 print(union)
 
     
-        
+        l
